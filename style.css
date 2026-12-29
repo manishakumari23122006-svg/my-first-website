@@ -1,0 +1,112 @@
+/* 1. Element Selector: Page background & centering */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f6f6ee;
+  color: #363c10;
+  margin: 0;
+  padding: 30px 15px;
+  display: flex;
+  justify-content: center;
+}
+
+/* 2. Class Selector: Main card container */
+.profile-card {
+  background-color: #eadecf;
+  max-width: 550px;
+  width: 100%;
+  padding: 30px;
+  border: 2px solid #cbd5e1;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Class Selector: Circular profile picture */
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px auto;
+  border: 4px solid #a32a0c;
+}
+
+/* 3. ID Selector: Main heading */
+#main-name {
+  text-align: center;
+  color: #2f1d1c;
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* Element Selector: Section headings */
+h2 {
+  color: #a14503;
+  font-size: 19px;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 6px;
+  margin-top: 20px;
+  margin-bottom: 12px;
+}
+
+/* Class Selector: Bio paragraph */
+.bio-text {
+  line-height: 1.6;
+  color: #475569;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* 4. Descendant Selector: Hobby badges */
+.tag-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-list li {
+  background-color: #e1fee0;
+  color: #a10303;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Descendant Selector: Goals list */
+.goal-list {
+  padding-left: 20px;
+  margin: 0;
+  color: #334155;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.goal-list li {
+  margin-bottom: 8px;
+}
+
+/* Class Selector: Footer & Link */
+.card-footer {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #342f2f;
+  text-align: center;
+  font-size: 14px;
+}
+
+.card-footer h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  color: #0f172a;
+}
+
+.resource-link {
+  color: #0284c7;
+  font-weight: bold;
+  text-decoration: none;
+}
